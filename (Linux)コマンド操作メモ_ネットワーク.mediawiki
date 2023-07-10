@@ -1,0 +1,74 @@
+== 一般的なネットワーク操作 ==
+;開いているポート一覧
+ netstat
+<code>-n</code> : ポート番号やアドレスを数値形式で表示, <code>-a</code> : LISTENとnon-LISTENの双方を表示, <code>-l</code> : LISTENのみ表示, <code>-p</code> : PID/プロセス名を表示, <code>-t</code> : TCPを表示, <code>-u</code> : UDPを表示
+;開いているソケット一覧
+ sockstat
+;帯域の表示
+ bwm-ng
+;ローカルネットワーク内で稼働しているマシンのIPアドレス一覧
+ nmap -sP [192.168.1.0/24]
+ arp-scan -I [adapter] -l [192.168.1.0/24]
+ netdiscover -r [192.168.1.0/24]
+ arp -a
+arp-scanでは<code> -I eth0 </code>スイッチを指定してネットワークアダプタを限定することもできる。arp -a は到達済み（キャッシュされた）マシンのみ表示
+;対象マシンのOS判定
+ nmap -A [対象マシンのIPアドレス]
+;対象マシンで開いているポート一覧
+ nmap -sV -F [対象マシンのIPアドレス]
+-sV スイッチで詳細表示, -F スイッチで代表的なポート限定
+;IPアドレスよりMACアドレスを調べる
+ arping -I eth0 [対象マシンのIPアドレス]
+
+== Samba ==
+;状態表示
+ smbstatus
+<code>-d=[LEVEL : 1〜10]</code> : conf反映状況なども表示
+ smbtree
+;設定ファイル解析
+ testparm
+
+== ssh接続 ==
+;公開鍵認証で接続
+ ssh -C -i /path/to/id_rsa user@example.com
+id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
+
+== tcpdump ==
+;指定したインターフェースをダンプする
+ tcpdump -i eth1
+;sshでリモートコンピュータに接続しtcpdumを起動、ローカルのWiresharkで表示
+ ssh -x root@example.com tcpdump -i eth0 -s 0 -U -w - | wireshark -k -i -
+
+== ssl ==
+;証明書の確認（https=443,smtp ssl=465,imap ssl=993,pop ssl=995）
+ openssl s_client -connect example.com:[443|465|993|995] [-showcerts] [-CAfile /etc/ssl/certs/ca-certificates.crt]
+ openssl s_client -connect example.com:443 [-showcerts] | openssl x509 -text
+;ローカルの証明書ファイルの内容確認
+ openssl x509 -text -noout -in ~/path/to/localcert.pem
+
+== rsync ==
+オプションスイッチの概要：
+ -a : -r (--recursive) -l (--links) -p (--perms)  -t (--times) -g (--group) -o (--owner) -D の同時設定と同じ
+ -v : 詳細表示（転送中のファイル名をリアルタイムに表示）
+ -n : プレビューのみ (--dry-run)
+ -z : 通信を圧縮する
+ --delete : コピー元で削除済みのファイルは、コピー先でも削除する
+ --existing : コピー先に存在しないファイルは対象外（新規にファイル作成しない）
+ --link-dest=[dir] : dirに同一ファイルが存在すれば、コピーせずにハードリンクを作成
+ --exclude='[pattern]' : patternを除外（複数指定の例 --exclude='.Trash*/' --exclude='*.bak'）
+ --modify-window=[second] : second秒以内は同じタイムスタンプとする（FATの場合1とすれば1秒以内は同一時刻と強制認識させられる）
+ --stats : 完了後に転送したファイル集計を表示する
+コピー元のディレクトリ末端に / を付けないと、そのディレクトリ自身もコピーされる。
+
+;プレビュー
+ rsync -avn /path/from/ /path/to/
+;バックアップ実行
+ rsync -av /path/from/ /path/to/
+;内容を圧縮して転送（ネットワーク経由時に威力発揮する場合も）
+ rsync -avz /path/from/ /path/to/
+;リモートサーバよりバックアップ
+ rsync -av user@example.com:/path/from/ /path/to/
+;sshトンネルで接続（公開鍵認証）
+ rsync -av -e "ssh -i /path/to/id_rsa" user@example.com:/path/from/ /path/to/
+;インクリメンタル バックアップ
+ rsync -av --link-dest=/path/to_previous/ /path/from/ /path/to/
