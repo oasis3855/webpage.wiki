@@ -1,0 +1,141 @@
+== ファイル名変換 ==
+;ファイル名の先頭／末尾に文字列を追加する
+ rename 's/^/文字列/' *.jpg
+ rename 's/.jpg$/文字列.jpg/' *.jpg
+
+;ファイル名を小文字に変換
+変換したいファイルのあるディレクトリに移動して、次のスクリプトを実行　（*.JPGが対象の場合の例）
+ for i in [A-Z]* ; do [ -f $i ] && mv -i $i `echo $i | tr '[A-Z]' '[a-z]'`; done;
+または
+ rename 'y/A-Z/a-z/' *
+
+ファイル名の特定文字列を置換
+ rename 's/置換前/置換後/' *
+
+;「空白文字」を「_（下線）」に変換する（半角版、全角版）
+ find ./dir/ -name "* *" | rename 's/ /_/g'
+ find ./dir/ -name "*　*" | rename 's/　/_/g'
+
+;連番ファイル（一時ファイル）を作成
+ touch temp{1..10}.tmp
+''または...''
+ for ((i=0;i<10;i++)); do echo -n > temp$i.tmp; done
+
+;フォルダ内のファイルを連番ファイル名に改名する。
+例：abc.txt, cdf.jpg -> 0001.txt, 0002.jpg
+
+<source lang="bash">
+&#35!/bin/sh
+
+&#35 http://mizupc8.bio.mie-u.ac.jp/pukiwiki/index.php?TIPS%2FLinux%2F019 をかなり参考にした。
+
+&#35 関数：get_sernumstr 番号 桁数
+get_sernumstr()
+{
+  tmpstr="$1"
+  while [ ${#tmpstr} -lt $2 ]
+    do
+      tmpstr="0"$tmpstr
+    done
+    echo $tmpstr
+}
+
+if [ $# -ne 1 ]
+then
+  echo "usage : renfile.sh basename\n\n"
+  echo " example renfile.sh test -> test0001.jpg\n example renfile.sh null -> 0001.jpg\n"
+  exit
+fi
+
+if [ "$1" = "null" ]
+then
+ TMP_BASE_NAME=""
+else
+ TMP_BASE_NAME=$1
+fi
+
+&#35 ファイル名の末尾は1からの連番とする。
+NUM=1
+&#35 数値は4桁。
+LEN=4
+
+for SRC in `find -maxdepth 1 -name "*" -type f | sort -n`; do
+  SERNO=`get_sernumstr $NUM $LEN`
+  DST="${TMP_BASE_NAME}${SERNO}.${SRC##*.}"
+  echo $SRC $DST
+  mv -i $SRC $DST
+  NUM=`expr $NUM + 1`
+done
+</source>
+
+;連番ファイル名を逆順のファイル名に並べ替える
+例：0001.jpg -> 004.jpg, 0002.jpg -> 003.jpg, 0003.jpg -> 002.jpg, 0004.jpg -> 001.jpg
+
+ ls *.jpg | sort -t - -k 2 -n --reverse | awk '{ printf "mv %s %03d.jpg\n", $0, NR }' | sh
+
+== その他のファイル名操作 ==
+;フルパスからコア部分を抜き出す（/dir/test.txt → test）
+ STR=/tmp/test.txt; echo `basename ${STR%.*}`
+;拡張子のみ抜き出す（/dir/test.txt → txt）
+ STR=/tmp/test.txt; echo ${STR##*.}
+;ファイル名のみ抜き出す（/dir/test.txt → test.txt）
+ STR=/tmp/test.txt; echo `basename ${STR}`
+ STR=/tmp/test.txt; echo ${STR##*/}
+;拡張子のみ取り外す（/dir/test.txt → /dir/test）
+ STR=/tmp/test.txt; echo ${STR%.*}
+;指定された拡張子”以外の”ファイルを検索する
+ find -name '*[^.jpg$]' -print
+;ShiftJISでzip圧縮を行う
+（あらかじめdataというディレクトリにファイルを格納しておく）
+ convmv --r --notest -f utf8 -t cp932 ./data
+ zip -r data.zip ./data
+
+
+== ファイル日時操作 ==
+;指定したディレクトリ以下のファイルのタイムスタンプを現在日時に変更
+ find /path/to/dir/ -name '*' -print -exec touch {} \;
+指定した日時に変更する場合は
+ find /path/to/dir/ -name '*' -print -exec touch -t YYYYMMDDhhmm.ss {} \;
+指定したファイルの日時に、他の全てのファイルを合わせる場合
+ find /path/to/dir/ -name '*' -print -exec touch --reference=Filename {} \;
+;ディレクトリ内で最も新しいファイルを表示する
+ ls -t | head -n 1
+;ファイルのタイムスタンプをコピーする（../ref/*.jpgのタイムスタンプを、./にそれぞれコピー）
+ find ./ -name '*.jpg' -print -exec sh -c 'touch -r ../ref/$(basename {}) {}' \;
+;指定されたディレクトリのファイル日時を、一定時間だけずらす
+ find ./ -name '*.jpg' -print -exec touch -r {} -d '-9 hour' {} \;
+
+
+== CD,DVDドライブ, ISOイメージファイル ==
+;isoイメージファイルの作成
+ readom dev=/dev/sr0 f=./imagefile.iso
+;日本語を含むisoイメージファイルのマウント（要root権限）
+ mount -o loop,iocharset=utf8 -t iso9660 ./imagefile.iso ./cdrom
+;User権限でisoイメージファイルのマウント
+ fuseiso -p ./imagefile.iso ./cdrom
+マウントを解除するときは、fuseisoプロセスをkillする。"-p"オプションはマウントdirを自動作成。
+GUI版は[https://launchpad.net/furiusisomount/ Furius ISO Mount]
+;トレイ開閉関連
+CD/DVDドライブをイジェクトする
+ eject [/dev/sr0]
+CD/DVDドライブのトレイを閉める
+ eject -t [/dev/sr0]
+;情報表示
+デフォルトの操作対象のCD/DVDドライブのデバイス名を得る
+ eject -n
+DVD±RWのメディア情報を表示する
+ dvd+rw-mediainfo /dev/sr0
+CD±RWドライブの情報を得る（マウントされている場合は <code>umount /dev/cdrom</code> してから）
+ cdrecord -checkdrive
+;DVD±RW書き込み
+DVD±RWを強制フォーマットする
+ dvd+rw-format /dev/sr0 -force
+DVD±RWにisoファイルを書き込む
+ growisofs [-speed=2] [-dvd-compat] -Z /dev/sr0=filename.iso
+;CD±RW書き込み
+CD±RWを強制フォーマットする（マウントされている場合は <code>umount /dev/cdrom</code> してから）
+ cdrecord [-v] [dev=/dev/sr0] blank=fast
+CD±RWにisoファイルを書き込む（マウントされている場合は <code>umount /dev/cdrom</code> してから）
+ cdrecord [-v] [-eject] [driveropts=burnfree] [dev=/dev/sr0] filename.iso
+;ドライブの読み書き可能なメディア形式を照会
+ cat /proc/sys/dev/cdrom/info
