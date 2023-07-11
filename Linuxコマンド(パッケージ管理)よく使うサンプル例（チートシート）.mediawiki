@@ -23,6 +23,9 @@
  yum clean all
  yum clean dbcache
  yum clean metadata
+;指定したパッケージに必要なライブラリをすべてインストール
+ yum-builddep PACKAGENAME.src.rpm
+
 == パッケージ管理（rpm） ==
 実行中の表示は -v オプション。さらに詳しいオプションは -vv オプション。<br/>
 操作実施せず、テストメッセージのみは --test オプション。<br/>
@@ -112,6 +115,13 @@ CLIに特化したapt-getコマンド、ターミナルアプリ上でインタ�
 === Synapticパッケージ・マネージャ===
 リポジトリの追加（例：[https://edge.launchpad.net/~ubuntu-mozilla-daily/+archive/ppa|PPA for Ubuntu Mozilla Daily Build Team]） 設定→リポジトリ→他のソフトウエア
  deb http://ppa.launchpad.net/ubuntu-mozilla-daily/ppa/ubuntu karmic main
+
+=== 開発環境（ライブラリのインストール） ===
+開発環境の基本機能をインストール
+ apt-get install build-essential
+指定したパッケージに必要なライブラリをすべてインストール
+ apt-get build-dep [PACKAGENAME]
+
 
 == パッケージ管理（snap） ==
 ;パッケージの追加（インストール）
