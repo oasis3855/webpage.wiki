@@ -72,3 +72,13 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
  rsync -av -e "ssh -i /path/to/id_rsa" user@example.com:/path/from/ /path/to/
 ;インクリメンタル バックアップ
  rsync -av --link-dest=/path/to_previous/ /path/from/ /path/to/
+
+== wifi ==
+;ネットワークデバイスの状態表示（wifi, ethernet等全てが対象）
+ nmcli device status
+;wifi APの一覧
+ nmcli device wifi list
+;wifi APに接続する
+ nmcli device wifi connect 'SSID' password 'PASSWORD' ifname wlan0
+;wifi APから切断する
+ nmcli dev disconnect wlan0
