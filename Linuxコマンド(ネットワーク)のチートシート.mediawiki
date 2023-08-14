@@ -1,4 +1,6 @@
 == 一般的なネットワーク操作 ==
+;ネットワーク ハードウエア一覧
+ lshw -C network
 ;開いているポート一覧
  netstat
 <code>-n</code> : ポート番号やアドレスを数値形式で表示, <code>-a</code> : LISTENとnon-LISTENの双方を表示, <code>-l</code> : LISTENのみ表示, <code>-p</code> : PID/プロセス名を表示, <code>-t</code> : TCPを表示, <code>-u</code> : UDPを表示
@@ -114,3 +116,11 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
 :非アクティブ化すると、（再度アクティブ化するまで）そのプロファイルでは自動接続できなくなる
 ;指定した接続プロファイル削除
  nmcli connection delete PROFILE_ID
+=== iw系 ===
+;サポートしている認証方式 (WPA, WPA2, TKIP ...)
+ iwlist IF_NAME auth
+;サポートしている機能
+ iwlist IF_NAME event
+;APスキャン
+ iwlist IF_NAME scan
+:wifi接続中は、当該APの情報のみ表示。全てのAPスキャン結果を得るには、APとの接続を切断(nmcli connection down PROFILE_ID)しておく必要がある
