@@ -75,10 +75,14 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
 
 == wifi ==
 === nmcli ===
-詳細なコマンド利用例は「[https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/networking_guide/sec-configuring_ip_networking_with_nmcli RedHat Enterprise Linux 7 : nmcli を使用する IP ネットワークの設定]」などを参照。通常は、対話形UIのmntuiを使うことも出来る
+詳細なコマンド利用例は「[https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/networking_guide/sec-configuring_ip_networking_with_nmcli RedHat Enterprise Linux 7 : nmcli を使用する IP ネットワークの設定]」などを参照。複雑な設定を行うときなどは、対話形UIのmntuiやnm-connection-editorを使ったほうが安全
 ;表示形式の選択
  nmcli [-t|-p|-f フィールド1,フィールド2,...]
 :-t:スクリプトで使用するための短い形式（コロン区切り）, -p:読みやすい形式, -f:表示フィールドをカスタマイズ
+;概要
+ device (wlp2s0, ...)
+   +- radio (wifi)               <- 機内モード、wifi有効／無効の切り替えはここで (nmcli radio wifi on|off)
+        +- connection (AP_SSID)  <- AP_SSIDへの接続切り替えはここで (nmcli connection up|down PROFILE_ID)
 ;ネットワークデバイスの状態表示
  nmcli device status
  nmcli device
@@ -98,11 +102,13 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
  nmcli device wifi connect SSID password PASSWORD [ifname IF_NAME]
 ;wifi APから切断する
  nmcli device disconnect IF_NAME
+;接続中のwifi APのパスワードを表示する
+ nmcli device wifi show-password [ifname IF_NAME]
 ;接続状態の表示
  nmcli connection show [--active]
 ;指定した接続プロファイルの詳細情報を表示
- nmcli -p connection show PROFILE_ID
-:PROFILE_IDはshowコマンドで一覧表示したときのNAMEフィールド名を指定する。デフォルト命名の場合は、NAMEフィールドはSSID名に一致している
+ nmcli -p [--show-secrets] connection show PROFILE_ID
+:PROFILE_IDはshowコマンドで一覧表示したときのNAMEフィールド名を指定する。デフォルト命名の場合は、NAMEフィールドはSSID名に一致している。--show-secretsスイッチをつけると、パスワードを表示する
 ;指定した接続プロファイルをアクティブ化／非アクティブ化
  nmcli connection up|down PROFILE_ID
 :非アクティブ化すると、（再度アクティブ化するまで）そのプロファイルでは自動接続できなくなる
