@@ -74,11 +74,22 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
  rsync -av --link-dest=/path/to_previous/ /path/from/ /path/to/
 
 == wifi ==
+=== nmcli ===
+詳細なコマンド利用例は「[https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/networking_guide/sec-configuring_ip_networking_with_nmcli RedHat Enterprise Linux 7 : nmcli を使用する IP ネットワークの設定]」などを参照
+;表示形式の選択
+ nmcli [-t|-p|-f フィールド1,フィールド2,...]
+:-t:スクリプトで使用するための短い形式（コロン区切り）, -p:読みやすい形式, -f:表示フィールドをカスタマイズ
 ;ネットワークデバイスの状態表示（wifi, ethernet等全てが対象）
  nmcli device status
+ nmcli device
 ;wifi APの一覧
  nmcli device wifi list
 ;wifi APに接続する
  nmcli device wifi connect 'SSID' password 'PASSWORD' ifname wlan0
 ;wifi APから切断する
  nmcli dev disconnect wlan0
+;接続状態の表示
+ nmcli connection show [--active]
+;指定した接続の詳細情報を表示
+ nmcli -p connection show NAME
+:NAMEはshowコマンドで一覧表示したときのNAMEフィールドを指定する
