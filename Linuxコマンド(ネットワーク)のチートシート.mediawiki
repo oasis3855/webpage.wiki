@@ -90,12 +90,14 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
  nmcli device connect|disconnect IF_NAME
  nmcli device up|down IF_NAME
 :up|downは最新のコマンドでは非推奨。connect|disconnectを利用する
+;wifi, 携帯データ通信（wwan）の有効／無効
+ nmcli radio wifi|wwan on|off
 ;wifi APの一覧
  nmcli device wifi list
 ;wifi APに接続する
- nmcli device wifi connect 'SSID' password 'PASSWORD' ifname wlan0
+ nmcli device wifi connect SSID password PASSWORD [ifname IF_NAME]
 ;wifi APから切断する
- nmcli device disconnect wlan0
+ nmcli device disconnect IF_NAME
 ;接続状態の表示
  nmcli connection show [--active]
 ;指定した接続プロファイルの詳細情報を表示
@@ -104,3 +106,5 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
 ;指定した接続プロファイルをアクティブ化／非アクティブ化
  nmcli connection up|down PROFILE_ID
 :非アクティブ化すると、（再度アクティブ化するまで）そのプロファイルでは自動接続できなくなる
+;指定した接続プロファイル削除
+ nmcli connection delete PROFILE_ID
