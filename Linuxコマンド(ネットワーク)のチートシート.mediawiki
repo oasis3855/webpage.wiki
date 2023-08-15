@@ -117,6 +117,8 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
 ;指定した接続プロファイル削除
  nmcli connection delete PROFILE_ID
 === iw系 ===
+;利用可能なチャンネル・周波数の一覧
+ iwlist frequency|channel
 ;サポートしている認証方式 (WPA, WPA2, TKIP ...)
  iwlist IF_NAME auth
 ;サポートしている機能
@@ -124,3 +126,6 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
 ;APスキャン
  iwlist IF_NAME scan
 :wifi接続中は、当該APの情報のみ表示。全てのAPスキャン結果を得るには、APとの接続を切断(nmcli connection down PROFILE_ID)しておく必要がある
+;接続状態の表示
+ iwconfig [IF_NAME]
+:NetworkManagerがネットワーク管理しているため、iw系のコマンドで個別に設定をすることはおそらく無い
