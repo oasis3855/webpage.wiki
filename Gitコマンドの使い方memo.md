@@ -1,4 +1,8 @@
-Gitコマンドの使い方memo
+[Home](https://oasis3855.github.io/webpage/index.html) > [Software](https://oasis3855.github.io/webpage/software/index.html) > [ソフトウエア開発・PC管理のメモ帳](https://oasis3855.github.io/webpage/software/software_server_memo.html) > this page (このページ)
+
+<br />
+
+Gitコマンドの基本的な使い方を個人的にメモしたものです。なお、ブランチに関するものは別に切り出して「[Gitコマンド（ブランチ編）の使い方memo](https://github.com/oasis3855/webpage/wiki/Git%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%EF%BC%88%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E7%B7%A8%EF%BC%89%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9memo)」に書いています
 
 <br />
 <br />
