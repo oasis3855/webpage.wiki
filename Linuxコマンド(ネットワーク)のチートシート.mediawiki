@@ -1,3 +1,12 @@
+[https://oasis3855.github.io/webpage/index.html Home] > [https://oasis3855.github.io/webpage/software/index.html Software] > [https://oasis3855.github.io/webpage/software/software_server_memo.html ソフトウエア開発・PC管理のメモ帳] > this page (このページ)
+
+<br />
+
+Linuxのネットワーク情報を得たり、設定を変更したりするコマンドを個人的にメモしたものです
+
+<br />
+<br />
+
 == 一般的なネットワーク操作 ==
 ;ネットワーク ハードウエア一覧
  lshw -C network
