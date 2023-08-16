@@ -1,4 +1,8 @@
-Gitリポジトリを部分抽出・結合する場合の作業例、コマンドmemo
+[Home](https://oasis3855.github.io/webpage/index.html) > [Software](https://oasis3855.github.io/webpage/software/index.html) > [ソフトウエア開発・PC管理のメモ帳](https://oasis3855.github.io/webpage/software/software_server_memo.html) > this page (このページ)
+
+<br />
+
+Gitリポジトリを部分抽出・結合する場合の作業例をコマンドの使い方を中心に個人的にメモしたものです
 
 <br />
 <br />
