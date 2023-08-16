@@ -18,12 +18,27 @@ Linuxのネットワーク情報を得たり、設定を変更したりするコ
  netdiscover -r [192.168.1.0/24]
  arp -a
 arp-scanでは<code> -I eth0 </code>スイッチを指定してネットワークアダプタを限定することもできる。arp -a は到達済み（キャッシュされた）マシンのみ表示
-=== net tools系 ===
-以前のLinuxで使われていた
+=== net-tools系とip系 ===
+net-tools系は、ip系に置き換えられているので、最新のLinuxではip系のコマンドを使う
+{|]
+|+ net-tools系とip系のコマンド例
+|-
+! 機能 !! net-tools !! ip 
+|-
+! アドレス表示 || ifconfig -a || ip addr 
+|-
+! ポート一覧 || netstat || ss 
+|-
+! 統計 || netstat -e || ip -s link 
+|}
+
+=== net-tools系 ===
 ;開いているポート一覧
  netstat
 <code>-n</code> : ポート番号やアドレスを数値形式で表示, <code>-a</code> : LISTENとnon-LISTENの双方を表示, <code>-l</code> : LISTENのみ表示, <code>-p</code> : PID/プロセス名を表示, <code>-t</code> : TCPを表示, <code>-u</code> : UDPを表示
 === ip系 ===
+手元に置く印刷用の「[https://access.redhat.com/sites/default/files/attachments/rh_ip_command_cheatsheet_1214_jcs_print_ja4.pdf ip コマンド チートシート for Red Hat Enterprise Linux]」が便利
+
 ;開いているソケット一覧
  ss [-t|-u] -a|-l [-o state established|connected]
 :-tはTCP限定、-uはUDP限定で表示する
@@ -32,7 +47,6 @@ arp-scanでは<code> -I eth0 </code>スイッチを指定してネットワー�
  ss [-t|-u] -p -a|-l [-o state established|connected]
 ;IPアドレスよりMACアドレスを調べる
  arping -I eth0 [対象マシンのIPアドレス]
-手元に置く印刷用の「[https://access.redhat.com/sites/default/files/attachments/rh_ip_command_cheatsheet_1214_jcs_print_ja4.pdf ip コマンド チートシート for Red Hat Enterprise Linux]」が便利
 ;ネットワークインターフェースの情報表示
  ip link [show dev IF_NAME]
 ;RX/TX統計を表示する
