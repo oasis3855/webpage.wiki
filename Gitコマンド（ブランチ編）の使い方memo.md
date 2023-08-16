@@ -1,7 +1,13 @@
-Gitコマンド（ブランチ編）の使い方memo
+[Home](https://oasis3855.github.io/webpage/index.html) > [Software](https://oasis3855.github.io/webpage/software/index.html) > [ソフトウエア開発・PC管理のメモ帳](https://oasis3855.github.io/webpage/software/software_server_memo.html) > this page (このページ)
+
+<br />
+
+Gitコマンドのブランチを用いた場合の使い方を個人的にメモしたものです。なお、ブランチに関わらない一般的なコマンドの使い方は「[Gitコマンドの使い方memo](https://github.com/oasis3855/webpage/wiki/Git%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9memo)」に書いています
 
 <br />
 <br />
+
+# ローカル リポジトリに対する操作コマンド
 
 ブランチの一覧を表示する。` --list `オプションは付けなくても一覧表示できる。` -v `オプションは直近のコミット文字列を表示する。` -a `オプションは、リモートも含めて一覧表示する。出力されたリストで * がついているものが、現在チェックアウトしているブランチ
 ```
@@ -55,6 +61,7 @@ git branch -D ブランチ名
 ```
 
 # リモート リポジトリに対する操作コマンド
+
 リモートのブランチ一覧を表示。` -r `オプションはリモートのみを表示対象。 ` -a `オプションはローカルとリモートの双方を対象
 ```
 git branch -r
