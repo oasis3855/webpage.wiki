@@ -1,4 +1,8 @@
-Gitリポジトリの履歴（コミット日時、メッセージ）を強制編集するコマンドmemo
+[Home](https://oasis3855.github.io/webpage/index.html) > [Software](https://oasis3855.github.io/webpage/software/index.html) > [ソフトウエア開発・PC管理のメモ帳](https://oasis3855.github.io/webpage/software/software_server_memo.html) > this page (このページ)
+
+<br />
+
+Gitリポジトリの履歴（コミット日時、メッセージ）を強制編集するコマンドの使い方を個人的にメモしたものです。なお、履歴の強制編集は **公式には推奨されていない** ため、自己責任でお願いします
 
 <br />
 <br />
