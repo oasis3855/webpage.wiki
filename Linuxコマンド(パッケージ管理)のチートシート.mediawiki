@@ -1,3 +1,12 @@
+[https://oasis3855.github.io/webpage/index.html Home] > [https://oasis3855.github.io/webpage/software/index.html Software] > [https://oasis3855.github.io/webpage/software/software_server_memo.html ソフトウエア開発・PC管理のメモ帳] > this page (このページ)
+
+<br />
+
+Linuxシステムのパッケージ管理を行うコマンドを個人的にメモしたものです
+
+<br />
+<br />
+
 == パッケージ管理（yum） ==
 パッケージ名の指定は、ワイルドカード文字 '*' が利用可能。
 ;新規パッケージのインストール
