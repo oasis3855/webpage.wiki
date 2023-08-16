@@ -1,4 +1,8 @@
-Gitコマンドを初めて利用する場合のLinux環境設定
+[Home](https://oasis3855.github.io/webpage/index.html) > [Software](https://oasis3855.github.io/webpage/software/index.html) > [ソフトウエア開発・PC管理のメモ帳](https://oasis3855.github.io/webpage/software/software_server_memo.html) > this page (このページ)
+
+<br />
+
+Gitコマンドを初めて利用する場合のLinux環境設定を個人的にメモしたものです
 
 <br />
 <br />
