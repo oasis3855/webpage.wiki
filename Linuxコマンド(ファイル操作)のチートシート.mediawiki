@@ -1,3 +1,12 @@
+[https://oasis3855.github.io/webpage/index.html Home] > [https://oasis3855.github.io/webpage/software/index.html Software] > [https://oasis3855.github.io/webpage/software/software_server_memo.html ソフトウエア開発・PC管理のメモ帳] > this page (このページ)
+
+<br />
+
+Linuxでファイル関連の処理を行うコマンドを個人的にメモしたものです
+
+<br />
+<br />
+
 == ファイル名変換 ==
 ;ファイル名の先頭／末尾に文字列を追加する
  rename 's/^/文字列/' *.jpg
