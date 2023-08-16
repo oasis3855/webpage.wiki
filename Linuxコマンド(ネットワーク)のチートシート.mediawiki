@@ -10,11 +10,6 @@ Linuxのネットワーク情報を得たり、設定を変更したりするコ
 == 一般的なネットワーク操作 ==
 ;ネットワーク ハードウエア一覧
  lshw -C network
-;開いているポート一覧
- netstat
-<code>-n</code> : ポート番号やアドレスを数値形式で表示, <code>-a</code> : LISTENとnon-LISTENの双方を表示, <code>-l</code> : LISTENのみ表示, <code>-p</code> : PID/プロセス名を表示, <code>-t</code> : TCPを表示, <code>-u</code> : UDPを表示
-;開いているソケット一覧
- sockstat
 ;帯域の表示
  bwm-ng
 ;ローカルネットワーク内で稼働しているマシンのIPアドレス一覧
@@ -23,13 +18,35 @@ Linuxのネットワーク情報を得たり、設定を変更したりするコ
  netdiscover -r [192.168.1.0/24]
  arp -a
 arp-scanでは<code> -I eth0 </code>スイッチを指定してネットワークアダプタを限定することもできる。arp -a は到達済み（キャッシュされた）マシンのみ表示
+=== net tools系 ===
+以前のLinuxで使われていた
+;開いているポート一覧
+ netstat
+<code>-n</code> : ポート番号やアドレスを数値形式で表示, <code>-a</code> : LISTENとnon-LISTENの双方を表示, <code>-l</code> : LISTENのみ表示, <code>-p</code> : PID/プロセス名を表示, <code>-t</code> : TCPを表示, <code>-u</code> : UDPを表示
+=== ip系 ===
+;開いているソケット一覧
+ ss [-t|-u] -a|-l [-o state established|connected]
+:-tはTCP限定、-uはUDP限定で表示する
+:-lはlisteningに限定、-aは全てを対象とする
+;開いているソケット一覧（プロセス名を表示）
+ ss [-t|-u] -p -a|-l [-o state established|connected]
+;IPアドレスよりMACアドレスを調べる
+ arping -I eth0 [対象マシンのIPアドレス]
+手元に置く印刷用の「[https://access.redhat.com/sites/default/files/attachments/rh_ip_command_cheatsheet_1214_jcs_print_ja4.pdf ip コマンド チートシート for Red Hat Enterprise Linux]」が便利
+;ネットワークインターフェースの情報表示
+ ip link [show dev IF_NAME]
+;RX/TX統計を表示する
+ ip -s link [show dev IF_NAME]
+;アドレスを表示
+ ip addr [show dev IF_NAME]
+;ルーティングを表示
+ ip route [show dev IF_NAME]
+=== nmap ===
 ;対象マシンのOS判定
  nmap -A [対象マシンのIPアドレス]
 ;対象マシンで開いているポート一覧
  nmap -sV -F [対象マシンのIPアドレス]
 -sV スイッチで詳細表示, -F スイッチで代表的なポート限定
-;IPアドレスよりMACアドレスを調べる
- arping -I eth0 [対象マシンのIPアドレス]
 
 == Samba ==
 ;状態表示
