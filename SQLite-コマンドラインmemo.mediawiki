@@ -1,0 +1,43 @@
+/index.html Software] > [https://oasis3855.github.io/webpage/software/software_server_memo.html ソフトウエア開発・PC管理のメモ帳] > this page (このページ)
+
+<br />
+
+SQLiteのコマンドを個人的にメモしたものです
+
+<br />
+<br />
+
+== 接続 ==
+ sqlite3 db_file
+
+== ヘルプ ==
+'''sqlite3プログラムの引数'''
+ sqlite -help
+
+'''sqlite3シェルコマンドラインのコマンド'''
+ .help
+
+== システム情報 ==
+'''環境設定値の表示'''
+ .show
+
+'''テーブル一覧の表示'''
+ .tables
+
+'''テーブル定義の表示'''
+ .schema [tbl_name]
+
+== DB操作 ==
+'''空き領域の削除、DBのコンパクト化''' : VACUUM コマンド （[http://www.sqlite.org/lang_vacuum.html ヘルプ]）
+
+ VACUUM;
+
+'''インデックスの再構築''' : REINDEX コマンド （[http://www.sqlite.org/lang_reindex.html ヘルプ]）
+
+ REINDEX [tbl_name]/[idx name];
+
+== 参考資料 ==
+
+* [https://www.sqlite.org/lang.html SQL構文] (SQLite公式web)
+* [https://perldoc.jp/docs/modules/DBD-SQLite-1.29/SQLite.pod DBD::SQLite] (perldoc)
+* [https://docs.python.org/ja/3/library/sqlite3.html sqlite3 DB-API 2.0 インターフェース] (Python document)
