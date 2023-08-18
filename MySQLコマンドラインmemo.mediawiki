@@ -116,7 +116,7 @@ MySQLのバージョンを表示する
 :全てのテーブルをドロップした後に…
  mysql -h db.example.com -u user_name -ppassword -d db_name < backupfile.dat
 
-:''詳細は [[(MySQL) MySQLのバックアップとリストア]] を参照''。
+:''詳細は [[MySQLバックアップとリストア]] を参照''。
 
 テーブル構造のエクスポート（-dスイッチで、テーブル内容出力を抑制）
  mysqldump -h db.example.com -u user_name -ppassword -d db_name table_name
