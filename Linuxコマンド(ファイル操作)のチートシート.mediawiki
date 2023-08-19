@@ -7,6 +7,15 @@ Linuxでファイル関連の処理を行うコマンドを個人的にメモし
 <br />
 <br />
 
+== ディスク操作 ==
+;ディスク、ファイルなどのコピー
+ ddrescue [-v|-v -v] [--ask] [--sector-size=512] [--cluster-size=128] [--log-events=イベントログ.txt] 入力ファイル 出力ファイル [MAPファイル.txt]
+:<code>--sector-size=512</code> : 1クラスターのサイズ (Bytes), <code>--cluster-size=128</code> : コピーする単位 (Sector), cluster-sizeを1とすれば、512Bytesずつコピーする
+:<code>--ask</code> : コピー開始前にプロンプト表示
+:<code>-v</code> : 経過を詳細表示
+;MAPファイルのビジュアル表示
+ ddrescuemap MAPファイル.txt
+
 == ファイル名変換 ==
 ;ファイル名の先頭／末尾に文字列を追加する
  rename 's/^/文字列/' *.jpg
