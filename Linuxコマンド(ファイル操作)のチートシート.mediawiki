@@ -7,13 +7,52 @@ Linuxでファイル関連の処理を行うコマンドを個人的にメモし
 <br />
 <br />
 
-== ディスク操作 ==
+== ブロックデバイスの命名法 ==
+;SATA, USBドライブ等
+:<code>sd</code> + <code>デバイス認識順 a b c ...</code> + <code>パーティションno 1 2 3 ...</code>
+:例 : sda3 = 1番目のデバイス(a)の3番目のパーティション(3)
+;NVMEドライブ
+:<code>nvme</code> + <code>コントローラno 0 1 2 ...</code> + <code>デバイスno 1 2 3 ...</code>+ <code>パーティションno 1 2 3 ...</code>
+:例 : nvme0n1p3 = 1番目のコントローラ(0)の1番目デバイス(1)の3番目のパーティション(3)
+
+== ディスク情報 ==
+;ブロックデバイス一覧情報
+ lsblk [--nodeps] [--bytes] [--fs] [デバイス名|パーティション名]
+:<code>--nodeps</code> : 個別パーティションを表示しない（デバイスのみ表示）、<code>--bytes</code> : 単位をBytes、<code>--fs</code> : 全情報を出力
+ blkid [-t NAME=値] [デバイス名|パーティション名]
+:<code>-t NAME=値</code> : TYPEカラムがext4のものだけ表示したい場合は<code>-t TYPE=ext4</code>
+:例 : <code>sudo blkid -t TYPE=ext4</code>
+ hdparm [-I] [-T] [-t] [デバイス名]
+:<code>-I</code> : 詳細情報を表示（NVMEでは不可）、<code>-T</code> : キャッシュリード速度を計測、<code>-t</code> : バッファードリード速度を計測
+:例 : <code>sudo hdparm -I /dev/sda</code>
+;パーティション情報
+ fdisk -l [デバイス名]
+;SMART情報
+ smartctl -a デバイス名
+;NVMEデバイス
+コントローラ一覧を表示
+ nvme list
+デバイスの詳細情報表示
+ nvme id-ctrl -H デバイス名
+:例 : <code>sudo nvme id-ctrl -H /dev/nvme0n1</code>
+SMART情報表示
+ nvme smart-log デバイス名
+エラー情報表示
+ nvme error-log デバイス名
+== ディスクコピー, ファイルコピー ==
 ;ディスク、ファイルなどのコピー
+ dd if=入力ファイル of=出力ファイル bs=ブロックサイズ count=回数
+:<code>bs=nnn</code> : デフォルトは512バイト、ほかに 1024, 1K(=1024Bytes), 1kB(=1000Bytes), 1M, 1MB(=1000*1000Bytes), 10M ... などと指定する
+:<code>count=nnn</code> : 指定しない場合のデフォルトはファイルエンドまたはディスクエンドまで、ほかにbsと同じく 1024, 1K, 1M ...
+:例 : 1MBytesのファイルを作成する
+ dd if=/dev/urandom of=./test.dat bs=1K count=1024
+途中経過表示のあるディスク, ファイルコピー
  ddrescue [-v|-v -v] [--ask] [--sector-size=512] [--cluster-size=128] [--log-events=イベントログ.txt] 入力ファイル 出力ファイル [MAPファイル.txt]
 :<code>--sector-size=512</code> : 1クラスターのサイズ (Bytes), <code>--cluster-size=128</code> : コピーする単位 (Sector), cluster-sizeを1とすれば、512Bytesずつコピーする
 :<code>--ask</code> : コピー開始前にプロンプト表示
 :<code>-v</code> : 経過を詳細表示
-;MAPファイルのビジュアル表示
+
+:ddrescue MAPファイルのビジュアル表示
  ddrescuemap MAPファイル.txt
 
 == ファイル名変換 ==
