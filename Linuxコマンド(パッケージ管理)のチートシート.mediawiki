@@ -32,7 +32,10 @@ Linuxシステムのパッケージ管理を行うコマンドを個人的にメ
  yum clean all
  yum clean dbcache
  yum clean metadata
-;指定したパッケージに必要なライブラリをすべてインストール
+=== 開発環境（ライブラリのインストール） ===
+開発環境の基本機能をインストール
+ yum groupinstall "Development Tools"
+指定したパッケージに必要なライブラリをすべてインストール
  yum-builddep PACKAGENAME.src.rpm
 
 == パッケージ管理（rpm） ==
@@ -121,9 +124,24 @@ CLIに特化したapt-getコマンド、ターミナルアプリ上でインタ�
  apt-get update
 例：<code>add-apt-repository ppa:test/sample_repository</code>
 
-=== Synapticパッケージ・マネージャ===
-リポジトリの追加（例：[https://edge.launchpad.net/~ubuntu-mozilla-daily/+archive/ppa|PPA for Ubuntu Mozilla Daily Build Team]） 設定→リポジトリ→他のソフトウエア
- deb http://ppa.launchpad.net/ubuntu-mozilla-daily/ppa/ubuntu karmic main
+=== aptリポジトリ ===
+リポジトリは /etc/apt/sources.list および /etc/apt/sources.list.d/*.list に次のような形で格納されている
+ deb http://jp.archive.ubuntu.com/ubuntu/ jammy main restricted
+ deb-src http://jp.archive.ubuntu.com/ubuntu/ jammy main multiverse restricted universe
+
+現在認識している全てのリポジトリを列挙（簡易的に…）
+ grep -r --include '*.list' '^deb ' /etc/apt/sources.list /etc/apt/sources.list.d/ | awk '{print $2, $3, $4, $5}'
+
+/etc/apt/sources.list に任意のリポジトリ行を追加する
+ wget -nc https://example.com/path/to/repo.key
+ sudo apt-key add repo.key
+ sudo apt-add-repository 'deb https://example.com/path/to/ xxenial main'
+
+/etc/apt/sources.list にPPAのリポジトリ行を追加する
+ sudo apt-add-repository ppa:DEVELOPPER_NAME/PPA_NAME
+
+/etc/apt/sources.list からPPAのリポジトリ行を'''削除'''する
+ sudo add-apt-repository --remove ppa:DEVELOPPER_NAME/PPA_NAME
 
 === 開発環境（ライブラリのインストール） ===
 開発環境の基本機能をインストール
