@@ -230,7 +230,7 @@ controlファイルを編集（最低限、次の項目は編集する）
 パッケージをビルド
  equivs-build
 
-== CPAN ==
+== Perl, CPAN ==
 ;モジュールの追加（cpanシェル内での実行）
  install [モジュール名]
 ;アップデート可能なモジュールの一覧（cpanシェル内での実行）
@@ -239,11 +239,23 @@ controlファイルを編集（最低限、次の項目は編集する）
 ;モジュールのアップデート（cpanシェル内での実行）
  upgrade
  upgrade [モジュール名]
+モジュールの検索パス表示
+ perl -e 'print join("\n",@INC)'
 ;モジュールの検索（cpanシェル内での実行）
  i /検索するキーワード/
  m /モジュール名/
 ;インストール済みのモジュール一覧表示
  find `perl -e 'print "@INC"'` -name '*.pm' -print
+:または
+ perl -MExtUtils::Installed -e '$inst=ExtUtils::Installed->new();print $_."\n" for $inst->modules'
+;インストールされているモジュール一覧表示（バージョン番号付き）
+ perl -MExtUtils::Installed -e '$inst=ExtUtils::Installed->new();print $_." (ver ".$inst->version($_).")\n" for $inst->modules'
+;特定モジュールのインストール ディレクトリの表示
+ find `perl -e 'print "@INC"'` -name 'モジュール名.pm' -print
+;モジュール一覧をインストール日時と共に一覧表示
+ grep Module `perldoc -l perllocal`
+ perldoc -tT perllocal
+
 ;ローカルのPerlモジュールをインストールする（ソースコードのディレクトリでビルド、インストール）
  perl ./Makefile.PL
  make
