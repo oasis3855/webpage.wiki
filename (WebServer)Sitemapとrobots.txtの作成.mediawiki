@@ -34,6 +34,11 @@ UNIXまたはLinuxサーバにログオンして、次のようなコマンド�
 
  find ~/www/* \( -name "*.html" -or -name "*.shtml" \) -print > sitemap.txt
 
+特定のディレクトリを除外したい場合は
+
+ find ~/www/* -not \( -path '~/www/cgi-bin/*' -or -path '~/www/data*' \) \( -name "*.html" -or -name "*.shtml" \) -print > sitemap.txt
+
+
 静的サイトでエスケープしなければならないようなURLは存在しないとして、次のステップに進む。
 
 公開したくない不必要なファイルを消去した後に、ファイルのフルパスをURLのフルパスに変更するために、次のようなPerlスクリプトを利用する。（下記の例では、/home/www を http://www.example.com に置き換えてURLフルパスにしている）
