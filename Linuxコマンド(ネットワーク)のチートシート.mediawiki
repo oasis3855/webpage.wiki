@@ -16,8 +16,8 @@ Linuxのネットワーク情報を得たり、設定を変更したりするコ
  bwm-ng
 ;ネットワーク転送速度計測
 -s はサーバ側、-cは計測側
- iperf -s
- iperf -c [相手先IPアドレス]
+ iperf [--server|-s]
+ iperf [[--client|-c] [相手先IPアドレス]] [[--bandwidth|-b] 1G]] [--enhanced|-e]
 ;ローカルネットワーク内で稼働しているマシンのIPアドレス一覧
  nmap -sP [192.168.1.0/24]
  arp-scan -I [adapter] -l [192.168.1.0/24]
