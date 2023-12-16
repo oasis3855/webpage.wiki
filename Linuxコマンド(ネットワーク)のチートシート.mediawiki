@@ -88,10 +88,12 @@ net-tools系は、ip系に置き換えられているので、最新のLinuxで�
 -sV スイッチで詳細表示, -F スイッチで代表的なポート限定
 
 == Samba ==
-;状態表示
+;ローカルマシンの状態表示
  smbstatus
-<code>-d=[LEVEL : 1〜10]</code> : conf反映状況なども表示
+<code>-d|--debuglevel=[LEVEL : 1〜10]</code> : 表示のデバッグレベル設定, <code>-S|--shares</code> : 共有中ドライブ一覧, <code>-L|--locks</code> : 共有中ファイル一覧, <code>-p|--processes</code> : プロセス一覧, <code>-v|--verbose</code> : 詳細表示
+;Sambaブラウザ
  smbtree
+<code>-d|--debuglevel=[LEVEL : 1〜10]</code> : 表示のデバッグレベル設定, <code>-D|--domains</code> : ドメインの一覧だけを表示, <code>-S|--servers</code> : ドメインとサーバーの一覧だけを表示
 ;設定ファイル解析
  testparm
 
