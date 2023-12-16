@@ -95,8 +95,14 @@ net-tools系は、ip系に置き換えられているので、最新のLinuxで�
  smbtree
 <code>-d|--debuglevel=[LEVEL : 1〜10]</code> : 表示のデバッグレベル設定, <code>-D|--domains</code> : ドメインの一覧だけを表示, <code>-S|--servers</code> : ドメインとサーバーの一覧だけを表示, <code>-U|--user=USERNAME</code> : 検索時に利用するユーザ名を指定
 ;NetBIOS名の検索
- nmblookup
-<code>-M|--master-browser [- --]</code> : マスターブラウザ（MSBROWSE）の検索, <code>-f|--flags [NetBIOS名]</code> : 指定したSMBサーバのフラグを表示, <code>-S|--status [NetBIOS名]</code> : 指定したSMBサーバのステータスを表示
+ nmblookup [NETBIOS_NAME|WORKGROUP|WORKGROUP#RESOURCE_TYPE]
+<code>-M|--master-browser [- --]</code> : マスターブラウザ（MSBROWSE）の検索, <code>-f|--flags [NetBIOS名]</code> : 指定したSMBサーバのフラグを表示, <code>-S|--status [NetBIOS名]</code> : 指定したSMBサーバのステータスを表示, <code>-A|--lookup-by-ip [IP ADDR]</code> : NetBIOS名ではなくIPアドレスを指定する。 
+<code>[NETBIOS_NAME|WORKGROUP#RESOURCE_TYPE]</code> : 検索対象はNetBIOS名またはワークグループ名とリソースタイプを指定。RESOURCE_TYPE : 00=Workstation 1b=master browser 20=file server。マスターブラウザの検索は nmblookup WORKGROUP#1b で可能。また、サーバ一覧は nmblookup WORKGROUP#00
+
+次の例は、WORKGROUP内のすべてのSMBサーバのIPアドレスを検索し、その中で192.168.1.10の情報を表示する。表示されたリソースタイプで1bがあればマスターブラウザ、20があればファイルサーバの機能がある。
+ nmblookup WORKGROUP
+ nmblookup -A 192.168.1.10
+
 ;設定ファイル解析
  testparm
 
