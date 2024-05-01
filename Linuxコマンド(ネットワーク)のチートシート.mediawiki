@@ -184,6 +184,11 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
  nmcli device wifi show-password [ifname IF_NAME]
 ;接続状態の表示
  nmcli connection show [--active]
+;プロファイルを新規作成
+ nmcli connection add con-name PROFILE_ID [ifname IF_NAME] type wifi SSID [AP_SSID]
+/etc/NetworkManager/system-connections/ ディレクトリに[プロファイル名.nmconnection]というキーファイルが作成される
+;プロファイルの一覧表示
+ nmcli connection show
 ;指定した接続プロファイルの詳細情報を表示
  nmcli -p [--show-secrets] connection show PROFILE_ID
 :PROFILE_IDはshowコマンドで一覧表示したときのNAMEフィールド名を指定する。デフォルト命名の場合は、NAMEフィールドはSSID名に一致している。--show-secretsスイッチをつけると、パスワードを表示する
