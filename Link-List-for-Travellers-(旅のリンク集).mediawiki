@@ -12,13 +12,13 @@
 * 米国 CIA [https://www.cia.gov/the-world-factbook/ The World Factbook]
 * 米国 Department of State [https://www.state.gov/countries-and-areas-list/ Countries and Areas] | [https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/ Travel Advisories]
 
-== オンライン地図 ==
+== マップ ==
 * [https://www.google.com/maps Google Maps]
 * [https://map.yahoo.co.jp/ Yahoo!マップ]
 * [https://map.baidu.com/ 百度地図 (Baidu Map)]
 * [https://www.openstreetmap.org/ OpenStreetMap]
 
-=== 日本の地図 ===
+; 日本の地図
 * 国土地理院 [https://maps.gsi.go.jp/ 国土地理院地図] | [https://maps.gsi.go.jp/vector/ Vector地図(試験公開)] | [https://sokuseikagis1.gsi.go.jp/top.html 基準点成果等閲覧] | [https://www.gsi.go.jp/tizu-kutyu.html 地図・空中写真・地理調査メニュー]
 * [https://www.its-mo.com/ いつもNAVI] (ゼンリン地図)
 * 環境省 [http://gis.biodic.go.jp/webgis/ 自然環境調査Web-GIS 植生地図]
@@ -27,21 +27,23 @@
 * 国土交通省 [https://www.mlit-data.jp/ 国土交通データプラットフォーム] | [https://www.reinfolib.mlit.go.jp/ 不動産情報ライブラリー(公示地価、土地取引価格)]
 * 国税庁 [https://www.rosenka.nta.go.jp/ 路線価図]
 
-=== 古地図 ===
+; 古地図
 * 埼玉大学教育学部 谷謙二研究室 [https://ktgis.net/kjmapw/ 今昔マップ]
 * University of Texas Libraries [https://maps.lib.utexas.edu/maps/index.html Perry-Castañeda Library (PCL) Map Collection]
 * 大阪大学附属図書館 [https://www.library.osaka-u.ac.jp/resource/collection/ 西洋古版アジア地図]
 * 台湾中央研究院人社中心 [https://gissrv4.sinica.edu.tw/gis/twhgis.aspx 臺灣百年歷史地圖]
 
-=== その他 ===
+; その他
 * [https://wiki-map.com/ Wiki-Map (Wikipediaマップ)]
 
 == エアライン ==
 ; ADS-Bによる航空機追跡Web
 * [https://www.flightradar24.com/ flightrader 24]
 * [https://www.flightaware.com/ Flight Aware]
+
 ; 空港
 * Wikipedia [https://ja.wikipedia.org/wiki/%E7%A9%BA%E6%B8%AF%E3%81%AE%E4%B8%80%E8%A6%A7 空港の一覧] | [https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF%E3%81%AE%E4%B8%80%E8%A6%A7 国際空港の一覧]
+
 ; その他
 * [https://www.seatguru.com/ Seat Guru : Airline Seat Maps]
 * [https://asn.flightsafety.org/ Aviation Safrty Network]
@@ -54,7 +56,15 @@
 == 鉄道・バス等 ==
 ; 日本
 * [https://transit.yahoo.co.jp/ Yahoo! 乗換案内、時刻表]
+; 中国
+* [https://trains.ctrip.com/ 携程旅行 火车票]
 ; ヨーロッパ
 * [http://www.railfaneurope.net/links.html Railfaneurope.net Links] (各国 鉄道会社へのリンク集)
 * [https://int.bahn.de/en DB: ドイツ鉄道]
+* [https://www.sbb.ch/en SBB: スイス連邦鉄道]
+* [https://www.nationalrail.co.uk/ UK National Rail]
+* [https://bustimes.org/ Bustime.org: UK Live Bus Tracker]
+* [https://mobility.portal.geops.io/ geops: Live Train/Bus Tracker]
+; アメリカ
+* [https://www.amtrak.com/home.html アムトラック]
 
