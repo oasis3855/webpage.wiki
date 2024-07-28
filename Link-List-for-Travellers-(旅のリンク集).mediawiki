@@ -1,0 +1,37 @@
+[https://oasis.halfmoon.jp/] > [https://oasis.halfmoon.jp/links/ リンク集] > このページ
+
+''Last Update 2024/07/27''
+
+&nbsp;
+
+&nbsp;
+
+== 各国情報 ==
+* 日本国 外務省 [https://www.mofa.go.jp/mofaj/area/index.html 国・地域] | [https://www.anzen.mofa.go.jp/index.html 海外安全対策] | [https://www.mofa.go.jp/mofaj/toko/medi/index.html 世界の医療事情]
+* 米国 CIA [https://www.cia.gov/the-world-factbook/ The World Factbook]
+* 米国 Department of State [https://www.state.gov/countries-and-areas-list/ Countries and Areas] | [https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/ Travel Advisories]
+
+== オンライン地図 ==
+* [https://www.google.com/maps Google Maps]
+* [https://map.yahoo.co.jp/ Yahoo!マップ]
+* [https://map.baidu.com/ 百度地図 (Baidu Map)]
+* [https://www.openstreetmap.org/ OpenStreetMap]
+
+=== 日本の地図 ===
+* 国土地理院 [https://maps.gsi.go.jp/ 国土地理院地図] | [https://maps.gsi.go.jp/vector/ Vector地図(試験公開)] | [https://sokuseikagis1.gsi.go.jp/top.html 基準点成果等閲覧] | [https://www.gsi.go.jp/tizu-kutyu.html 地図・空中写真・地理調査メニュー]
+* [https://www.its-mo.com/ いつもNAVI] (ゼンリン地図)
+* 環境省 [http://gis.biodic.go.jp/webgis/ 自然環境調査Web-GIS 植生地図]
+* 産業技術総合研究所 [https://gbank.gsj.jp/geonavi/ 地質図Navi]
+* 農研機構 [https://soil-inventory.rad.naro.go.jp/figure.html 土壌図]
+* 国土交通省 [https://www.mlit-data.jp/ 国土交通データプラットフォーム] | [https://www.reinfolib.mlit.go.jp/ 不動産情報ライブラリー(公示地価、土地取引価格)]
+* 国税庁 [https://www.rosenka.nta.go.jp/ 路線価図]
+
+=== 古地図 ===
+* 埼玉大学教育学部 谷謙二研究室 [https://ktgis.net/kjmapw/ 今昔マップ]
+* University of Texas Libraries [https://maps.lib.utexas.edu/maps/index.html Perry-Castañeda Library (PCL) Map Collection]
+* 大阪大学附属図書館 [https://www.library.osaka-u.ac.jp/resource/collection/ 西洋古版アジア地図]
+* 台湾中央研究院人社中心 [https://gissrv4.sinica.edu.tw/gis/twhgis.aspx 臺灣百年歷史地圖]
+
+=== その他 ===
+* [https://wiki-map.com/ Wiki-Map (Wikipediaマップ)]
+
