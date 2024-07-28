@@ -7,6 +7,7 @@
 &nbsp;
 
 == 各国情報 ==
+* Wikipedia [https://ja.wikipedia.org/wiki/%E5%9B%BD%E3%81%AE%E4%B8%80%E8%A6%A7 国の一覧]
 * 日本国 外務省 [https://www.mofa.go.jp/mofaj/area/index.html 国・地域] | [https://www.anzen.mofa.go.jp/index.html 海外安全対策] | [https://www.mofa.go.jp/mofaj/toko/medi/index.html 世界の医療事情]
 * 米国 CIA [https://www.cia.gov/the-world-factbook/ The World Factbook]
 * 米国 Department of State [https://www.state.gov/countries-and-areas-list/ Countries and Areas] | [https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/ Travel Advisories]
@@ -34,4 +35,17 @@
 
 === その他 ===
 * [https://wiki-map.com/ Wiki-Map (Wikipediaマップ)]
+
+== エアライン ==
+; ADS-Bによる航空機追跡Web
+* [https://www.flightradar24.com/ flightrader 24]
+* [https://www.flightaware.com/ Flight Aware]
+; 空港
+* Wikipedia [https://ja.wikipedia.org/wiki/%E7%A9%BA%E6%B8%AF%E3%81%AE%E4%B8%80%E8%A6%A7 空港の一覧] | [https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF%E3%81%AE%E4%B8%80%E8%A6%A7 国際空港の一覧]
+
+== 海運 ==
+; AISによる船舶追跡Web
+* [https://www.marinetraffic.com/en/ais/home Marine Traffic]
+
+== 鉄道・バス等 ==
 
