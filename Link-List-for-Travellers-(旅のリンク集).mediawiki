@@ -68,3 +68,17 @@
 ; アメリカ
 * [https://www.amtrak.com/home.html アムトラック]
 
+== 気象 ==
+; 日本
+* [https://www.jma.go.jp/jma/index.html 気象庁] 雨雲レーダー・アメダス・衛星画像・予報 [https://www.jma.go.jp/bosai/#pro&disp=radar!hrpns,amedas!temp,himawari!ir,forecast_table,weather_map!now&area_type=offices&area_code=130000&row=b4b4b4&col=dhdhdhdhrd 東京] | [https://www.jma.go.jp/bosai/#pro&disp=radar!hrpns,amedas!temp,himawari!ir,forecast_table,weather_map!now&area_type=offices&area_code=270000&row=b4b4b4&col=dhdhdhdhrd 大阪]
+*[https://tenki.jp/ 日本気象協会]
+* 国土交通省 川の防災情報 [https://www.river.go.jp/kawabou/pc/rd?zm=6&clat=36.90597988519294&clon=137.17529296875003&fld=0&rdtype=xrain&rdnum=1&rdopa=40&mapType=0&viewGrpStg=0&viewRd=1&viewRW=1&viewRiver=1&viewPoint=1 XRAIN]
+* 環境省 [https://soramame.env.go.jp/ 大気汚染物質広域監視システム そらまめくん]
+* [https://www.imocwx.com/cwm.php 国際気象海洋]
+
+
+; 数値予報
+* [https://www.windy.com Windy.com]
+* Tropical Tidbits [https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=wpac&pkg=mslp_pcpn 西太平洋] | [https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=eu&pkg=mslp_pcpn&runtime=2024072818&fh=6 ヨーロッパ] | [https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=us&pkg=mslp_pcpn&runtime=2024072818&fh=6 北アメリカ]
+* [http://weather-gpv.info/ GPV気象予報 (日本域)]
+
