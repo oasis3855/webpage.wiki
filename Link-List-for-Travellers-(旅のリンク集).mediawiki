@@ -112,3 +112,10 @@
 ; 暦
 * 国立天文台 [https://eco.mtk.nao.ac.jp/koyomi/ 暦計算室]
 * Sky &amp; Telescope [https://skyandtelescope.org/observing/interactive-sky-watching-tools/skyandtelescope-coms-almanac/# Astronomical Almanac]
+
+== 翻訳・辞書 ==
+* [https://translate.google.co.jp/ Google翻訳]
+* [https://gemini.google.com/app?hl=ja Google AI (Gemini)]
+* [https://www.deepl.com/ja/translator DeepL翻訳]
+* [https://www.bing.com/chat?q=Microsoft+Copilot&FORM=hpcodx Microsoft AI (Copilot)]
+* weblio [https://ejje.weblio.jp/ 英和・和英] | [https://www.weblio.jp/ 国語]
