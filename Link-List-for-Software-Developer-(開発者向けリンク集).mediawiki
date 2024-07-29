@@ -1,0 +1,55 @@
+[https://oasis.halfmoon.jp/] > [https://oasis.halfmoon.jp/links/ リンク集] > このページ
+
+''Last Update 2024/07/27''
+
+&nbsp;
+
+&nbsp;
+
+== C/C++ ==
+* [https://learn.microsoft.com/ja-jp/cpp/cpp/cpp-language-reference?view=msvc-170 Microsoft C++ 言語リファレンス] | [https://learn.microsoft.com/ja-jp/cpp/c-language/c-language-reference?view=msvc-170 C言語リファレンス]
+* [https://learn.microsoft.com/ja-jp/cpp/?view=msvc-170 Microsoft C++、C、およびアセンブラーのドキュメント]
+* [https://cpprefjp.github.io/ cpprefjp - C++日本語リファレンス]
+* [https://ja.cppreference.com/w/ cppreference.com C++リファレンス]
+
+== Python ==
+* [https://docs.python.org/ja/3/ Python 3 ドキュメント]
+* [https://peps.python.org/pep-0008/ PEP 8 – Style Guide for Python Code]
+* [https://pep8-ja.readthedocs.io/ja/latest/ PEP 8 Python コードのスタイルガイド]
+
+;ライブラリのドキュメント
+* [https://docs.python.org/ja/3/library/ Python標準ライブラリの一覧]
+** [https://docs.python.org/ja/3/library/datetime.html datetime 日付と時間]
+** [https://docs.python.org/ja/3/library/glob.html glob --- ファイル検索]
+** [https://docs.python.org/ja/3/library/json.html json エンコーダーとデコーダー]
+** [https://docs.python.org/ja/3/library/math.html math --- 数学関数]
+** [https://docs.python.org/ja/3/library/re.html re --- 正規表現]
+** [https://docs.python.org/ja/3/library/tkinter.html tkinter --- Tcl/Tk インターフェース]
+** [https://docs.python.org/ja/3/library/sys.html sys --- システム固有のパラメータと関数]
+* [https://pypi.org/ Python Package Index (PyPI) リポジトリ]
+** [https://numpy.org/doc/stable/ NumPy] 行列等のscientific computing
+** [https://matplotlib.org/stable/api/index matplotlib] データのグラフ化
+** [https://pandas.pydata.org/ pandas] データ分析と可視化
+** [https://www.crummy.com/software/BeautifulSoup/bs4/doc/ Beautiful Soup] HTML/XML スクレイピング
+** [https://dateutil.readthedocs.io/en/stable/ dateutil] 日時計算
+** [https://opencv.org/ OpenCV] 画像・動画処理
+
+== Perl ==
+* [https://perldoc.perl.org/ Perldoc]
+* [https://perldoc.jp/ perldoc.jp]
+* [https://rfs.jp/sb/perl SMART Perl講座]
+* [https://www.tohoho-web.com/perl5/index.html とほほのperl入門]
+
+;ライブラリ
+* [https://www.cpan.org/ CPAN]
+* [https://metacpan.org/ meta::cpan]
+
+== PHP ==
+* [https://www.php.net/manual/ja/ PHP マニュアル (php.net)]
+* [https://www.php.net/manual/ja/funcref.php PHP 関数リファレンス (php.net)]
+
+== Linux manpage ==
+* [https://man.freebsd.org/cgi/man.cgi freeBSD Manual Pages]
+* [https://manpages.ubuntu.com/ Ubuntu manuals]
+* [https://wiki.archlinux.jp/ archlinux]
+* [https://linuxjm.sourceforge.io/ JM Project] Linux 関連のマニュアルページの日本語ページ
