@@ -69,16 +69,46 @@
 * [https://www.amtrak.com/home.html アムトラック]
 
 == 気象 ==
+; 全世界
+* [https://zoom.earth/maps/satellite/ Zoom Earth リアルタイム気象衛星画像]
+* [https://www.wunderground.com/ Weather Underground] | [https://www.wunderground.com/wundermap wundermap 気象観測データ等 インタラクティブ マップ]
+* [https://www.tropicalstormrisk.com/ Tropical Storm Risk 台風・サイクロン・ハリケーン予報]
+
 ; 日本
 * [https://www.jma.go.jp/jma/index.html 気象庁] 雨雲レーダー・アメダス・衛星画像・予報 [https://www.jma.go.jp/bosai/#pro&disp=radar!hrpns,amedas!temp,himawari!ir,forecast_table,weather_map!now&area_type=offices&area_code=130000&row=b4b4b4&col=dhdhdhdhrd 東京] | [https://www.jma.go.jp/bosai/#pro&disp=radar!hrpns,amedas!temp,himawari!ir,forecast_table,weather_map!now&area_type=offices&area_code=270000&row=b4b4b4&col=dhdhdhdhrd 大阪]
 *[https://tenki.jp/ 日本気象協会]
 * 国土交通省 川の防災情報 [https://www.river.go.jp/kawabou/pc/rd?zm=6&clat=36.90597988519294&clon=137.17529296875003&fld=0&rdtype=xrain&rdnum=1&rdopa=40&mapType=0&viewGrpStg=0&viewRd=1&viewRW=1&viewRiver=1&viewPoint=1 XRAIN]
 * 環境省 [https://soramame.env.go.jp/ 大気汚染物質広域監視システム そらまめくん]
 * [https://www.imocwx.com/cwm.php 国際気象海洋]
+* 高知大学 [http://weather.is.kochi-u.ac.jp/wiki/archive 気象情報頁] | [http://weather.is.kochi-u.ac.jp/sat/JPN/ 気象衛星 高解像度可視画像] | [http://weather.is.kochi-u.ac.jp/sat/hdfe/ 気象衛星 赤外画像]
 
 
 ; 数値予報
 * [https://www.windy.com Windy.com]
 * Tropical Tidbits [https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=wpac&pkg=mslp_pcpn 西太平洋] | [https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=eu&pkg=mslp_pcpn&runtime=2024072818&fh=6 ヨーロッパ] | [https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=us&pkg=mslp_pcpn&runtime=2024072818&fh=6 北アメリカ]
 * [http://weather-gpv.info/ GPV気象予報 (日本域)]
+* George Mason University [http://wxmaps.org/fcst.php Medium Range Weather Forecast] | [http://wxmaps.org/pix/forecasts 地域別画像ファイル]
+* 北海道放送 [https://www.hbc.co.jp/weather/pro-weather.html 専門天気図]
 
+; 登山気象予報
+* [https://www.mountain-forecast.com/ Mountain Forecast] | [https://www.mountain-forecast.com/peaks/Tateyama/forecasts/3015 立山] | [https://www.mountain-forecast.com/peaks/Hotakadake/forecasts/3190 奥穂高岳] | [https://www.mountain-forecast.com/peaks/Mount-Kisokoma/forecasts/2956 木曽駒ヶ岳] | [https://www.mountain-forecast.com/peaks/Kita-Dake/forecasts/3192 北岳] | [https://www.mountain-forecast.com/peaks/Mount-Aka-Yatsugatake/forecasts/2899 八ヶ岳(赤岳)] | [https://www.mountain-forecast.com/peaks/Mount-Takao/forecasts/599 高尾山] | [https://www.mountain-forecast.com/peaks/Mount-Rokko/forecasts/932 六甲山]
+* [https://tenkura.n-kishou.co.jp/tk/kanko/ka_type.html?type=15 てんきとくらす]
+* [https://tenki.jp/mountain/ 日本気象協会 山の天気]
+* [http://www.ystenki.jp/kanki.html 週間寒気予想]
+
+== 防災 ==
+; 地震
+* 防災科学技術研究所 [https://www.hinet.bosai.go.jp/ Hi-net 高感度地震観測網]
+* HARVEST EQMAP [https://www.hbc.co.jp/weather/pro-weather.html 関東] | [http://tkypub.eri.u-tokyo.ac.jp/harvest/eqmap/wkyMAP1.html 関西] | [http://tkypub.eri.u-tokyo.ac.jp/harvest/eqmap/hsoMAP7.html 中国四国]
+
+== 天文 ==
+; プラネタリウム
+* [https://stellarium-web.org/ Stellarium Web]
+* [https://www.stellatheater.com/index.html Stella Theater Web]
+
+; 人工衛星
+* [https://www.heavens-above.com/ HEAVENS ABOVE]
+
+; 暦
+* 国立天文台 [https://eco.mtk.nao.ac.jp/koyomi/ 暦計算室]
+* Sky &amp; Telescope [https://skyandtelescope.org/observing/interactive-sky-watching-tools/skyandtelescope-coms-almanac/# Astronomical Almanac]
