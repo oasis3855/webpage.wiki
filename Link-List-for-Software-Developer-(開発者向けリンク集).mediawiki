@@ -48,8 +48,29 @@
 * [https://www.php.net/manual/ja/ PHP マニュアル (php.net)]
 * [https://www.php.net/manual/ja/funcref.php PHP 関数リファレンス (php.net)]
 
+== HTML ==
+; W3C
+* 現行基準: [https://html.spec.whatwg.org/multipage/ HTML -- Living Standard] | [https://momdo.github.io/html/ 日本語版]
+* 廃止: [https://www.w3.org/TR/2021/SPSD-html52-20210128/ HTML 5仕様書]
+* 廃止: [https://www.w3.org/TR/html401/ HTML 4.01仕様書] | [http://www.asahi-net.or.jp/~sd5a-ucd/rec-html401j/cover.html 日本語版]
+* 廃止: [https://www.w3.org/TR/html5-diff/ HTML5 Differences from HTML4]
+* 廃止: [https://www.w3.org/TR/xhtml1/ XHTML 1.0仕様書] | [http://www.doraneko.org/webauth/xhtml10/20000126/Overview.html 日本語版]
+* 現行基準 [https://www.w3.org/TR/CSS22/ CSS 2.2仕様書] | [https://momdo.github.io/css2/Overview.html 日本語版]
+* [https://www.w3.org/Consortium/Translation/Japanese W3Cの仕様書等の文書の日本語訳集]
+; 構文チェック
+* [https://validator.w3.org/ W3C Markup Validation Service -- HTML, XHTML]
+* [https://jigsaw.w3.org/css-validator/ W3C CSS Validation Service]
+
+;その他
+* [https://developer.mozilla.org/ja/docs/Web/HTML/Reference Mozilla HTML リファレンス]
+* [https://www.htmq.com/ HTMLクイックリファレンス]
+* [https://www.tohoho-web.com/www.htm とほほのWWW入門]
+* [https://www.tagindex.com/ TAG index]
+
 == Linux manpage ==
 * [https://man.freebsd.org/cgi/man.cgi freeBSD Manual Pages]
 * [https://manpages.ubuntu.com/ Ubuntu manuals]
 * [https://wiki.archlinux.jp/ archlinux]
 * [https://linuxjm.sourceforge.io/ JM Project] Linux 関連のマニュアルページの日本語ページ
+
+＝
