@@ -66,6 +66,7 @@
 * [https://www.htmq.com/ HTMLクイックリファレンス]
 * [https://www.tohoho-web.com/www.htm とほほのWWW入門]
 * [https://www.tagindex.com/ TAG index]
+* [https://www.css-designsample.com/csstemplate/index.html 無料CSSテンプレート]
 
 == Linux manpage ==
 * [https://man.freebsd.org/cgi/man.cgi freeBSD Manual Pages]
@@ -73,4 +74,13 @@
 * [https://wiki.archlinux.jp/ archlinux]
 * [https://linuxjm.sourceforge.io/ JM Project] Linux 関連のマニュアルページの日本語ページ
 
-＝
+== RFC ==
+* RFC 768 (UDP) [https://www.ietf.org/rfc/rfc768.txt IETF] | [https://www5d.biglobe.ne.jp/~stssk/rfc/rfc768j.html 日本語訳]
+* RFC 793 (TCP) [https://www.ietf.org/rfc/rfc793.txt IETF] | [https://www2s.biglobe.ne.jp/~hig/tcpip/tcp.html 日本語訳]
+* RFC 791 (IP) [https://www.ietf.org/rfc/rfc791.txt IETF] | [https://www2s.biglobe.ne.jp/~hig/tcpip/ip.html 日本語訳]
+* RFC 826 (ARP) [https://www.ietf.org/rfc/rfc826.txt IETF] | [http://srgia.com/docs/rfc826j.html 日本語訳]
+
+
+
+== その他 ==
+* [https://www.ipa.go.jp/archive/security/vuln/programming/index.html IPAセキュア・プログラミング講座]
