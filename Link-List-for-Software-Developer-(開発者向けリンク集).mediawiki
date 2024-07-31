@@ -75,12 +75,27 @@
 * [https://linuxjm.sourceforge.io/ JM Project] Linux 関連のマニュアルページの日本語ページ
 
 == RFC ==
+; [https://ja.wikipedia.org/wiki/Request_for_Comments Request for Comments](Wikipedia)
+* [https://www.ietf.org/rfc/ IETF RFC List (https://www.ietf.org/rfc/)]
+* [http://www.rfcsearch.org/ RFC Index and Search]
 * RFC 768 (UDP) [https://www.ietf.org/rfc/rfc768.txt IETF] | [https://www5d.biglobe.ne.jp/~stssk/rfc/rfc768j.html 日本語訳]
 * RFC 793 (TCP) [https://www.ietf.org/rfc/rfc793.txt IETF] | [https://www2s.biglobe.ne.jp/~hig/tcpip/tcp.html 日本語訳]
 * RFC 791 (IP) [https://www.ietf.org/rfc/rfc791.txt IETF] | [https://www2s.biglobe.ne.jp/~hig/tcpip/ip.html 日本語訳]
 * RFC 826 (ARP) [https://www.ietf.org/rfc/rfc826.txt IETF] | [http://srgia.com/docs/rfc826j.html 日本語訳]
-
+* RFC 2131 (DHCP) [http://www.ietf.org/rfc/rfc2131.txt IETF] | [http://srgia.com/docs/rfc2131j.html 日本語訳]
+* RFC854 (telnet) [http://www.ietf.org/rfc/rfc854.txt IETF] | [http://srgia.com/docs/rfc854j.html 日本語]
+*RFC 1157 (SNMP) [http://www.ietf.org/rfc/rfc1157.txt IETF] | [http://srgia.com/docs/rfc1157j.html 日本語訳]
+* RFC 959 (FTP) [http://www.ietf.org/rfc/rfc959.txt IETF] | [http://srgia.com/docs/rfc959j.html 日本語訳]
+* RFC 1034 (DNS) [http://www.ietf.org/rfc/rfc1034.txt IETF] | [http://srgia.com/docs/rfc1034j.html 日本語訳]
+* RFC 1035 (DNS) [http://www.ietf.org/rfc/rfc1035.txt IETF] | [http://srgia.com/docs/rfc1035j.html 日本語訳]
+* RFC 1945 (HTTP/1.0) [http://www.ietf.org/rfc/rfc1945.txt IETF] | [https://www.umin.ac.jp/http-man/http1.0jp.txt 日本語訳]
+* RFC 2616 (HTTP/1.1) [http://www.ietf.org/rfc/rfc2616.txt IETF] | [https://triple-underscore.github.io/rfc-others/RFC2616-ja.html 日本語訳]
+* RFC 1939 (POP3) [http://www.ietf.org/rfc/rfc1939.txt IETF] | [http://srgia.com/docs/rfc1939j.html 日本語訳]
+* RCF 5321 (SMTP) [http://www.ietf.org/rfc/rfc5321.txt IETF] | [http://srgia.com/docs/rfc5321j.html 日本語訳]
 
 
 == その他 ==
 * [https://www.ipa.go.jp/archive/security/vuln/programming/index.html IPAセキュア・プログラミング講座]
+* [http://whois.nic.ad.jp/cgi-bin/whois_gw JPNIC WHOIS Gateway]
+* [https://www.iphiroba.jp/env.php IPひろば無料版 ブラウザの環境変数表示]
+* [https://hackertarget.com/nmap-online-port-scanner/ Nmap: Online Port Scanner]
