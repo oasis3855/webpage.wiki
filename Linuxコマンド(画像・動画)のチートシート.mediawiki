@@ -130,6 +130,10 @@ pdfファイルを左右に2分割して別々に保存
 convertコマンドのみでも変換できるが、遅い
  convert *.jpg ../output.pdf
 
+;pdfファイルをjpg/pngファイルに変換する
+ pdftoppm -jpeg -jpegopt quality=75 [input.pdf] [出力ファイル接頭詞]
+ pdftoppm -png [input.pdf] [出力ファイル接頭詞]
+
 ;パスワードで保護する（128bitで暗号化）
  pdftk [input.pdf] output [output.pdf] owner_pw OWN_PASSWORD user_pw USR_PASSWORD
 パスワードを解除して保存する
