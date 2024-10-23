@@ -39,6 +39,8 @@ SMART情報表示
  nvme smart-log デバイス名
 エラー情報表示
  nvme error-log デバイス名
+
+
 == ディスクコピー, ファイルコピー ==
 ;ディスク、ファイルなどのコピー
  dd if=入力ファイル of=出力ファイル bs=ブロックサイズ count=回数
@@ -54,6 +56,25 @@ SMART情報表示
 
 :ddrescue MAPファイルのビジュアル表示
  ddrescuemap MAPファイル.txt
+
+
+== ファイル 一般的操作 ==
+; 開かれているファイルと、プロセス名の一覧表示 （パス名はワイルドカード可 : 例 /var/log/*）
+ lsof [パス名]
+プロセス名（9カラム目）で並べ替える場合は
+ lsof | sort -k 9
+特定のユーザのみ
+ lsof -u [user]
+ lsof -u '[user-1],[user-2],[...]'
+ネットワークを用いているもののみ （例としてsshのみの抽出も）
+ lsof -i
+ lsof -i:ssh
+特定のプロセスのみ （例としてssh）
+ lsof -c [process name]
+ lsof -c ssh
+複数条件で
+ lsof -a -c [process name] -u [user]
+
 
 == ファイル名変換 ==
 ;ファイル名の先頭／末尾に文字列を追加する
@@ -129,6 +150,7 @@ done
 例：0001.jpg -> 004.jpg, 0002.jpg -> 003.jpg, 0003.jpg -> 002.jpg, 0004.jpg -> 001.jpg
 
  ls *.jpg | sort -t - -k 2 -n --reverse | awk '{ printf "mv %s %03d.jpg\n", $0, NR }' | sh
+
 
 == その他のファイル名操作 ==
 ;フルパスからコア部分を抜き出す（/dir/test.txt → test）
