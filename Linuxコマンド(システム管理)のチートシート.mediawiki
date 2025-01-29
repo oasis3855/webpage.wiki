@@ -153,7 +153,7 @@ FAT32の場合、現在のボリュームラベルを表示後に変更入力に
 ;ハードウエア情報
  lshw -c display
  xwininfo
-;画面表示の明るさ、ガンマ設定
+;画面表示の明るさ、ガンマ設定（XOrg）
 設定（ガンマ値は0.0〜1.0, 明るさは0.0〜）
  xrandr --output HDMI1 --gamma 1.0:1.0:1.0
  xrandr --brightness 1.0
@@ -162,6 +162,10 @@ FAT32の場合、現在のボリュームラベルを表示後に変更入力に
  xrandr --verbose | grep -e Gamma -e Brightness
 ガンマ設定値のみ変更する
  xgamma -gamma 0.9
+;画面表示の明るさ、ガンマ設定（Wayland）
+[https://github.com/zb3/gnome-gamma-tool gnome-gamma-tool]を用いる。各値の変化範囲は0.0〜1.0
+ python3 ./gnome-gamma-tool.py --yes --brightness 1.0
+ python3 ./gnome-gamma-tool.py --yes --gamma 1.0
 ;画面解像度
 スケーリング1.0倍（通常の表示）
  xrandr --output HDMI1 --scale 1.0x1.0
