@@ -100,6 +100,11 @@ CLIに特化したapt-getコマンド、ターミナルアプリ上でインタ�
 「パッケージの保留」が出た場合、依存関係をチェックしてからアップグレードを行う
  apt-get -s dist-upgrade
  apt-get dist-upgrade
+;パッケージの自動アップデートを阻止する
+パッケージごとの設定の確認（install:自動アップデートON, hold:自動アップデートOFF）
+ dpkg --get-selections
+指定したパッケージの自動アップデートをOFF
+ echo [パッケージ名] hold | sudo dpkg --set-selections
 ;既存パッケージの削除
  apt-get remove [パッケージ名]
 ;パッケージ情報の表示
