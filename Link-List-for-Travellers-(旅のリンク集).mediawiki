@@ -32,6 +32,7 @@
 * University of Texas Libraries [https://maps.lib.utexas.edu/maps/index.html Perry-Castañeda Library (PCL) Map Collection]
 * 大阪大学附属図書館 [https://www.library.osaka-u.ac.jp/resource/collection/ 西洋古版アジア地図]
 * 台湾中央研究院人社中心 [https://gissrv4.sinica.edu.tw/gis/twhgis.aspx 臺灣百年歷史地圖]
+* David Rumsey Historical Map Collection [https://rumsey.geogarage.com/maps/geb133.html 東京 1892年], [https://rumsey.geogarage.com/maps/gG14.html 大阪 1806年]
 
 ; その他
 * [https://wiki-map.com/ Wiki-Map (Wikipediaマップ)]
