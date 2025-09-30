@@ -69,6 +69,11 @@
 * [https://www.tagindex.com/ TAG index]
 * [https://www.css-designsample.com/csstemplate/index.html 無料CSSテンプレート]
 
+== JavaScript ==
+* [https://developer.mozilla.org/ja/docs/Web/JavaScript MDN Web Docs, JavaScript]
+* [https://www.w3schools.com/jsref/jsref_reference.asp W3Schools, JavaScript Reference]
+* [https://jsdoc.app/ documenting JavaScript with JSDoc]
+
 == Linux manpage ==
 * [https://man.freebsd.org/cgi/man.cgi freeBSD Manual Pages]
 * [https://manpages.ubuntu.com/ Ubuntu manuals]
