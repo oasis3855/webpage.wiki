@@ -74,6 +74,10 @@
 * [https://www.w3schools.com/jsref/jsref_reference.asp W3Schools, JavaScript Reference]
 * [https://jsdoc.app/ documenting JavaScript with JSDoc]
 
+== microcontroller program ==
+* [https://docs.arduino.cc/language-reference/ Arduiuno Language Reference]
+* [https://arduino-esp8266.readthedocs.io/en/latest/ ESP8266 Arduino Core’s documentation]
+
 == Linux manpage ==
 * [https://man.freebsd.org/cgi/man.cgi freeBSD Manual Pages]
 * [https://manpages.ubuntu.com/ Ubuntu manuals]
