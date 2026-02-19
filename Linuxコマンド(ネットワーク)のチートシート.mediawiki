@@ -140,6 +140,8 @@ id_rsaは秘密鍵ファイル。 <code>-C</code> : 通信を圧縮処理する
 
 ;プレビュー
  rsync -avn /path/from/ /path/to/
+;同一性のチェック(ファイル内容のチェックサムで比較)
+rsync -rvn --checksum --stats /path/from/ /path/to/
 ;バックアップ実行
  rsync -av /path/from/ /path/to/
 ;内容を圧縮して転送（ネットワーク経由時に威力発揮する場合も）
