@@ -82,6 +82,7 @@
 * 環境省 [https://soramame.env.go.jp/ 大気汚染物質広域監視システム そらまめくん]
 * [https://www.imocwx.com/cwm.php 国際気象海洋]
 * 高知大学 [http://weather.is.kochi-u.ac.jp/wiki/archive 気象情報頁] | [http://weather.is.kochi-u.ac.jp/sat/JPN/ 気象衛星 高解像度可視画像] | [http://weather.is.kochi-u.ac.jp/sat/hdfe/ 気象衛星 赤外画像]
+* [https://weather-models.info/index.html Weather Models] [https://weather-models.info/latest/himawari-japan-vis.html ひまわり画像(日本域可視)] | [https://weather-models.info/latest/sat_hires.html GEO-KOMPSAT-2A/2B高解像度画像]
 
 
 ; 数値予報
